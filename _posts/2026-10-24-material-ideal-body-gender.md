@@ -311,7 +311,7 @@ I've had an ideal body gender image that did not lie within the realm acceptable
 
 These dreams felt impossible, unrealistic, outside the realm of what was physically possible and achievable. Me, a kid who couldn't wash myself regularly, who couldn't brush or comb my hair, whose embodied body gender was so clearly "boy", how could these dreams be anything but fantasy, and shameful, gross fantasy at that? 
 
-But look at me now: recent photos. My skin is the texture I wished it was, insofar as I had a specific wish. My curves aren't done growing, but they're coming along. My face is soft, not as I would've imagined it but it's moved. I am beautiful, my body is beautiful, though it took time and conversations with my partners and others to help me see that.
+But look at me now: [transition photos](https://isaacg1.github.io/gender/#transition-photos). My skin is the texture I wished it was, insofar as I had a specific wish. My curves aren't done growing, but they're coming along. My face is soft, not as I would've imagined it but it's moved. I am beautiful, my body is beautiful, though it took time and conversations with my partners and others to help me see that.
 
 I wish I could talk to my old self at 13 or 15, and hug them and tell them that the future is bright, that your dreams will come true. I can't, not directly, but I can talk to the part of myself that is still scared and lonely and ashamed. And I can talk to you.
 
