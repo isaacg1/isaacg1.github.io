@@ -337,7 +337,7 @@ For all this confusion and divergent experiences and poor communication, trans p
 
 Moreover, we are on a continuum. The experiences of nonbinary people who don't desire bodily transition and the experiences of cis-by-default people have a lot in common. Different responses to similar underlying experiences.
 
-Let us join together, in organizing and action, to resist the coercive gender pressures that are harming all of us. Let us not be divided by our differing gender experiences and our differing response to that pressure. I will stand with you if you will stand with me.
+Let us join together, in organizing and action, to resist the coercive gender pressures that are harming all of us. Let us not be divided by our differing gender experiences and our differing response to that pressure. I will stand with you, and I hope you will stand with me.
 
 ### Body Gender Liberation
 
